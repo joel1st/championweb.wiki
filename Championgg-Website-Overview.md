@@ -9,6 +9,27 @@ ChampionWeb's **folder structure** ...
 **bin** folder includes the starting point of the website (www.js) as well as the script to update the server.
 
 **routes** are all of the http end points that glue the application together. Routes take a request and return a filled in template from.
+
+**models** are the list of schemas the web server uses.
+
+**db** contains the data to be restored to the database. 
+
+**public** are all of the static files used for the front end (css, js, html). 
+
+**middleware** holds all self created middleware. 
+
+**logic** contains useful methods that are used throughout the web server.
+
+**api_static** holds data dragon static Json data.
+
+**app.js** holds the express related stuff.
+
+**headline.js** holds the message to display at the top of the website.
+
+**update_server.sh** the script to run to update the production server 
+
+**update_data.sh** the script to run to replace the db folder with the most recent data + minifies/concats JavaScript and CSS
+
 ## Typical Run Through
 
 A typical run through is as follows.
